@@ -91,6 +91,19 @@ HTML header: <title>dCache 12.0 Release Notes</title>
 
 We want to thank Shawn McKee and Niklas Edmundsson for their contributions.
 
+## Release 12.0.901
+
+### test
+
+TODO(release): describe "test: add short sandbox pipeline with the release notes PR job" (c1f957860b), or delete this line
+
+### Changelog 12.0.8..12.0.901
+
+<!-- git log 12.0.8..12.0.901 -no-merges -format='[%h](https://github.com/dcache/dcache/commit/%H)%n:   %s%n' -->
+
+[c1f957860b](https://github.com/dcache/dcache/commit/c1f957860b1527392edc4b6e0bf83591a1c0c134)
+:   test: add short sandbox pipeline with the release notes PR job
+
 ## Release 12.0.8
 
 ### Changes affecting multiple services
