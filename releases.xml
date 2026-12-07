@@ -252,7 +252,23 @@
       <notes-url>release-notes-12.0.shtml</notes-url>
       <version-prefix>12.0.</version-prefix>
     
-     <release version="8" recommended="1">
+     <release version="903" recommended="1">
+        <date>07.12.2026</date>
+        <package name="Debian package">
+          <download-url>_VERSION-1_all.deb</download-url>
+          <md5sum>0b6c32e3d699cdd165fb9cf64a70a8e5</md5sum>
+        </package>
+        <package name="rpm">
+          <download-url>-VERSION-1.noarch.rpm</download-url>
+          <md5sum>5c9c4def786a4cf177c271bfbfb02572</md5sum>
+        </package>
+        <package name="tgz">
+          <download-url>-VERSION.tar.gz</download-url>
+          <md5sum>a0f9414985f35c9c36d5596c49f63d88</md5sum>
+        </package>
+      </release>
+
+      <release version="8">
         <date>24.11.2026</date>
         <package name="Debian package">
           <download-url>_VERSION-1_all.deb</download-url>

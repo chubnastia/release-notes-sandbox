@@ -91,6 +91,31 @@ HTML header: <title>dCache 12.0 Release Notes</title>
 
 We want to thank Shawn McKee and Niklas Edmundsson for their contributions.
 
+## Release 12.0.903
+
+### ci
+
+TODO(release): describe "ci: push the container only from dcache/dcache" (c78a63e652), or delete this line
+
+TODO(release): describe "ci: open a release notes PR after a release tag" (a86ad9ae2a), or delete this line
+
+### test
+
+TODO(release): describe "test: set version 12.0.903" (1924c08659), or delete this line
+
+### Changelog 12.0.8..12.0.903
+
+<!-- git log 12.0.8..12.0.903 -no-merges -format='[%h](https://github.com/dcache/dcache/commit/%H)%n:   %s%n' -->
+
+[1924c08659](https://github.com/dcache/dcache/commit/1924c08659252fab470b1b82ba58c8ff45b08c44)
+:   test: set version 12.0.903
+
+[a86ad9ae2a](https://github.com/dcache/dcache/commit/a86ad9ae2a0c08d275131c461f4981b960831b4b)
+:   ci: open a release notes PR after a release tag
+
+[c78a63e652](https://github.com/dcache/dcache/commit/c78a63e652cf2e5bc7019f820736b6e433c09afa)
+:   ci: push the container only from dcache/dcache
+
 ## Release 12.0.8
 
 ### Changes affecting multiple services
